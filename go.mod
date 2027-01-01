@@ -3,7 +3,7 @@ module github.com/coffeebeats/gdenv
 go 1.26.0
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/charmbracelet/log v1.0.0
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/jarcoal/httpmock v1.4.2
